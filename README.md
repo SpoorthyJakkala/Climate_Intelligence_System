@@ -149,6 +149,8 @@ The main objective of this project is to explore how machine learning and data a
 
 It provides practical experience in data collection, preprocessing, model training, evaluation and interactive dashboard development.
 
+⭐ If you find this project interesting, feel free to explore the repository!
+
 ## 👩‍💻 Developed By
 
 **Spoorthy Jakkala**
@@ -158,5 +160,9 @@ B.Tech – Artificial Intelligence and Machine Learning
 GitHub: [SpoorthyJakkala](https://github.com/SpoorthyJakkala)
 
 ---
+## 📄 Project Documentation & Screenshots
 
-⭐ If you find this project interesting, feel free to explore the repository!
+Explore the complete project documentation, including dashboard screenshots, visualizations, predictions, anomaly detection, risk assessment and recommendations.
+
+[📥 View Climate Intelligence System (PDF)](Climate_Intelligence_System.pdf)
+
